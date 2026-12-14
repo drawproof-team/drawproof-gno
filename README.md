@@ -75,6 +75,15 @@ gnodev local -empty-blocks=true .
 - **Explorer / UI**: `https://latest.testnets.gno.land/r/g1x3ypr2vhlhygt7vszua2zcgs83mw0j7duasnsm/drawproof`
 - **Demo Video**: `<DEMO_VIDEO_URL>`
 
+### Demo run on this deployment (2026-12-14, Taipei)
+
+- **Source hashes deployed**: `drawproof.gno` sha256 `afde192597068992d081b3af187b3d2e810eb71c1e3f581fbce88bb182042f36`; `gnomod.toml` sha256 `48bf57631ce87a6890c462675e08a84fb16c6cda1b73abb45eb1805f972492cc`.
+- **Draw #2 "D5 Demo Draw 2 - 2026-12-14" — Drawn**: registrations in order #0 `g19dnypaner6qg0wekrwz6wpsu07t23cujh5t447`, #1 `g1tr4u4f6nfqrw60x5an6wvc3pe0hkjkqucfzqu3`, #2 `g175p93r0felul5cyxv99tpwhvtz20s9hh02c2vz`; secrets revealed out of order (#1 → #0 → #2); `seed` `20d1e67d4dc0f860d194477a9c8563da1f813a1969b959cc0e0ff3079a348485`; `index = 0`; winner #0 `g19dnypaner6qg0wekrwz6wpsu07t23cujh5t447` (the first revealer was #1, so the winner did not depend on reveal order).
+- **Draw #1 "D5 Demo Draw 2026-12-14" — Cancelled**: 0 registrations → first `RunDraw` after `revealDeadline` extended it once (21:29:46 → 21:44:46), second `RunDraw` cancelled it; Render shows `流局（0 人 reveal）`, `延長次數 1`.
+- **Participant addresses used**: the demo keys are `demoD`/`demoE`/`demoF` above. The earlier prepared keys `demoA` (`g1e4c920rtaqvvxej7l7r049l7z2sxg3sjnp54xf`), `demoB` (`g1x7wx8hgxhmla9v7z883fp4gjaemr48tvhyeanm`) and `demoC` (`g1ez6866u5l8fx5cxaxam409q37nfv9xcaneu4ng`) could not sign with `gnokey v1.8.1` (`unrecognized KDF type`, keys were created by a different tool version), so three new keys were created for the run; the old addresses hold testnet GNOT only and took no part in the demo.
+- **How the demo transactions were sent**: with `gnokey` CLI from the deployer side against `onyx-1` (no browser wallet was connected). Every transaction above is public on chain; the Render UI behaves identically when a wallet such as Adena signs the same calls.
+
+
 ## Repository Structure
 
 - `drawproof.gno` — Core realm logic, commit-reveal state machine, and `Render()` UI
