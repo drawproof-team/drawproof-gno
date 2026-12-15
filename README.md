@@ -75,7 +75,7 @@ gnodev local -empty-blocks=true .
 - **Explorer / UI**: `https://latest.testnets.gno.land/r/g1x3ypr2vhlhygt7vszua2zcgs83mw0j7duasnsm/drawproof`
 - **Source Repository**: `https://github.com/drawproof-team/drawproof-gno`
 - **Mainnet deployment**: pending (planned after the free GNOT window on 2026-12-16 09:00 Taipei; the mainnet realm link will be added here)
-- **Demo Video**: `<DEMO_VIDEO_URL>`
+- **Demo Video**: `https://youtu.be/7SmTJEQLN_Y`
 
 ### Demo run on this deployment (2026-12-14, Taipei)
 
